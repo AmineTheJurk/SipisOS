@@ -3,6 +3,10 @@
 A small 32-bit x86 operating system with a text-mode interface, built on
 [SipisKernel](https://github.com/AmineTheJurk/SipisKernel).
 
+Releated (Or Used) Projects :
+[SipisKernel](https://github.com/AmineTheJurk/SipisKernel)
+
+
 - **Interface:** menu with a clock, files and editor (kept in memory, lost on
   reboot), calculator, Snake, system info, reboot and shut down
 - **From SipisKernel:** serial, VGA text and framebuffer output, interrupts,
@@ -33,3 +37,4 @@ BIOS boot only. US keyboard layout. Shut down works in virtual machines only.
 Not tested on real hardware. The Ethernet drivers are small rewrites based on
 OpenBSD's; each file keeps its original licence notice, and some include the old
 BSD advertising clause.
+
